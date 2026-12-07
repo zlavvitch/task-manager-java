@@ -1,0 +1,2 @@
+Command: javac --release 17 -encoding UTF-8 -d out src/TaskManager.java
+Return code: 0
